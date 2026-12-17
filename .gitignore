@@ -1,0 +1,7 @@
+out/
+*.class
+lib/*.jar
+db.properties
+.idea/
+*.iml
+.vscode/
